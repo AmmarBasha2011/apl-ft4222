@@ -1,20 +1,20 @@
 {
-  "name": "ft4222",
-  "package": "ft4222",
-  "version": "1.0.0",
-  "title": "مكتبة ft4222 — مكتبة ft4222 للغة APL للغة APL",
-  "description": "مكتبة ft4222 للغة APL. كلمات عربية للغة APL تلف حزمة ft4222.",
-  "entry": "ft4222_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ft4222"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ft4222"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ft4222"
+ "name": "ft4222",
+ "package": "ft4222",
+ "version": "1.0.0",
+ "title": "مكتبة ft4222 للغة APL",
+ "description": "مكتبة ft4222 للغة APL. كلمات عربية للغة APL تلف حزمة ft4222.",
+ "entry": "ft4222_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ft4222"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ft4222"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ft4222"
 }
