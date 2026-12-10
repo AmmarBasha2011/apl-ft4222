@@ -3,7 +3,7 @@
  "package": "ft4222",
  "version": "1.0.0",
  "title": "مكتبة ft4222 للغة APL",
- "description": "مكتبة ft4222 للغة APL. كلمات عربية للغة APL تلف حزمة ft4222.",
+ "description": "التحكم في منافذ GPIO لشرائح FT4222 بأسماء عربية: المخارج والمنافذ والمحفّزات.",
  "entry": "ft4222_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
